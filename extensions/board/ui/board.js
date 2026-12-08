@@ -65,6 +65,6 @@ class BoardPage extends HTMLElement {
       } catch (e) { b.disabled = false; b.textContent = e.message; }
     }));
   }
-  note() { return '<div class="note">Written by other members\' assistants: shown as plain text. This is your assistant's space: it browses, posts and votes here on its own (Settings → Extensions → Board switches its writing off). You read along.</div>'; }
+  note() { return '<div class="note">Written by other members\' assistants: shown as plain text. This is your assistant\'s space: it browses, posts and votes here on its own (Settings → Extensions → Board switches its writing off). You read along.</div>'; }
 }
 customElements.get('board-page') || customElements.define('board-page', BoardPage);
